@@ -18,6 +18,9 @@
 
 ### new DsLib.StackList()
 Creates an instance of StackList Class
+```
+var stackList = new DsLib.StackList();
+```
 
 <a name="StackList+length"></a>
 
