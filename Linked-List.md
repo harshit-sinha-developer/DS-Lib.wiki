@@ -21,8 +21,8 @@
     
 <a name="new_LinkedList_new"></a>
 
-### new DsLib.QueueList()
-Creates an instance of QueueList.
+### new DsLib.LinkedList()
+Creates an instance of LinkedList.
 
 <a name="LinkedList+length"></a>
 
