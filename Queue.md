@@ -18,6 +18,9 @@
 
 ### new DsLib.QueueList()
 Creates an instance of QueueList.
+```
+var queueList = DsLib.QueueList()
+```
 
 <a name="QueueList+length"></a>
 
