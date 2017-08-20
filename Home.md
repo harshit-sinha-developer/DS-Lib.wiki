@@ -1,4 +1,4 @@
-Welcome to the DS-Lib wiki
+Welcome to the DS-Lib wiki <br/>
 DS-Lib is a Data Structure Library for developers to get a quick implementation of various Data Structures
 
 **Table of Contents**
