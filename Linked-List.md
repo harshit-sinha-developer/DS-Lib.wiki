@@ -4,6 +4,7 @@
 
 ### Members
 * [LinkedList](#LinkedList)
+    * [new LinkedList()](#new_LinkedList_new)
     * [.length](#LinkedList+length)
     * [.addItem(itemValue)](#LinkedList+addItem) ⇒ <code>void</code>
     * [.addItemAtStart(itemValue)](#LinkedList+addItemAtStart) ⇒ <code>void</code>
@@ -18,6 +19,11 @@
     * [.map(callback)](#LinkedList+map) ⇒ <code>void</code>
     * [.toArray()](#LinkedList+toArray) ⇒ <code>Array.&lt;any&gt;</code>
     
+<a name="new_LinkedList_new"></a>
+
+### new DsLib.QueueList()
+Creates an instance of QueueList.
+
 <a name="LinkedList+length"></a>
 
 ### LinkedList.length
