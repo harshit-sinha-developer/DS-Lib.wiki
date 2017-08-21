@@ -1,18 +1,14 @@
 <a name="QueueList"></a>
 
-## QueueList
-**Kind**: global class  
-**Export**:   
-
-* [QueueList](#QueueList)
-    * [new QueueList()](#new_QueueList_new)
-    * [.length](#QueueList+length)
-    * [.enqueue(item)](#QueueList+enqueue) ⇒ <code>void</code>
-    * [.dequeue()](#QueueList+dequeue) ⇒ <code>any</code>
-    * [.isEmpty()](#QueueList+isEmpty) ⇒ <code>boolean</code>
-    * [.peek()](#QueueList+peek) ⇒ <code>any</code>
-    * [.map(callback)](#QueueList+map) ⇒ <code>void</code>
-    * [.toArray()](#QueueList+toArray) ⇒ <code>Array.&lt;any&gt;</code>
+## Members
+* [new QueueList()](#new_QueueList_new)
+* [.length](#QueueList+length)
+* [.enqueue(item)](#QueueList+enqueue) ⇒ <code>void</code>
+* [.dequeue()](#QueueList+dequeue) ⇒ <code>any</code>
+* [.isEmpty()](#QueueList+isEmpty) ⇒ <code>boolean</code>
+* [.peek()](#QueueList+peek) ⇒ <code>any</code>
+* [.map(callback)](#QueueList+map) ⇒ <code>void</code>
+* [.toArray()](#QueueList+toArray) ⇒ <code>Array.&lt;any&gt;</code>
     
 <a name="new_QueueList_new"></a>
 
