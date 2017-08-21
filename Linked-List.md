@@ -149,13 +149,35 @@ console.log(linkedList.getItemAtIndex(1)); // 2
 ### linkedList.removeFirstItem() ⇒ <code>void</code>
 Removes the first item from the linked list
 
-**Kind**: instance method of [<code>LinkedList</code>](#LinkedList)  
+**Kind**: instance method of [<code>LinkedList</code>](#LinkedList) 
+```
+linkedList.addItem(1);
+linkedList.addItem(2);
+linkedList.addItem(3);
+
+console.log(linkedList.toArray()); // [1, 2, 3]
+
+linkedList.removeFirstItem();
+console.log(linkedList.toArray()); // [2, 3]
+``` 
+
 <a name="LinkedList+removeLastItem"></a>
 
 ### linkedList.removeLastItem() ⇒ <code>void</code>
 Removes the last item from the linked list
 
-**Kind**: instance method of [<code>LinkedList</code>](#LinkedList)  
+**Kind**: instance method of [<code>LinkedList</code>](#LinkedList)
+```
+linkedList.addItem(1);
+linkedList.addItem(2);
+linkedList.addItem(3);
+
+console.log(linkedList.toArray()); // [1, 2, 3]
+
+linkedList.removeLastItem();
+console.log(linkedList.toArray()); // [1, 2]
+``` 
+
 <a name="LinkedList+removeItemAtIndex"></a>
 
 ### linkedList.removeItemAtIndex(index) ⇒ <code>void</code>
@@ -166,6 +188,16 @@ Removes an item at the given index of linked list
 | Param | Type |
 | --- | --- |
 | index | <code>number</code> | 
+```
+linkedList.addItem(1);
+linkedList.addItem(2);
+linkedList.addItem(3);
+
+console.log(linkedList.toArray()); // [1, 2, 3]
+
+linkedList.removeItemAtIndex(1); // Removes item at index 1 i.e 2
+console.log(linkedList.toArray()); // [1, 3]
+``` 
 
 <a name="LinkedList+updateItem"></a>
 
@@ -178,6 +210,17 @@ Updates an item of the linked list
 | --- | --- | --- |
 | index | <code>number</code> | The index |
 | value | <code>any</code> | New value |
+```
+linkedList.addItem(1);
+linkedList.addItem(2);
+linkedList.addItem(3);
+
+console.log(linkedList.toArray()); // [1, 2, 3]
+
+linkedList.updateItem(1, 77); // Updates item at index 1 to 77
+console.log(linkedList.toArray()); // [1, 77, 3]
+``` 
+
 
 <a name="LinkedList+map"></a>
 
