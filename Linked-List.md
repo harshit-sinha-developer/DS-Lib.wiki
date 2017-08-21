@@ -232,9 +232,31 @@ Map function for the linked list
 | Param | Type |
 | --- | --- |
 | callback | <code>function</code> | 
+```
+linkedList.addItem(1);
+linkedList.addItem(2);
+linkedList.addItem(3);
+
+// callback is called for each item in the list with index and value of the element
+linkedList.map(function(index, val) {
+	console.log(index, val);
+});
+
+// callback is called for each item in the list with value of the element
+linkedList.map(function(val) {
+	console.log(val);
+});
+```
 
 <a name="LinkedList+toArray"></a>
 
 ### linkedList.toArray() ⇒ <code>Array.&lt;any&gt;</code>
 Returns the linked list in the form of an array
+```
+linkedList.addItem(1);
+linkedList.addItem(2);
+linkedList.addItem(3);
 
+// Returns all the elements of the linked list in the form of an array
+console.log(linkedList.toArray()); // [1, 2, 3]
+```
