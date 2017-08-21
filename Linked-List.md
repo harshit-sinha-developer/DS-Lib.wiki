@@ -1,5 +1,8 @@
+[Linked List](https://en.wikipedia.org/wiki/Linked_list) are one of the most fundamental data structures used to associate linked or "chained" data in memory.
+Ds-Lib provides the DsLib.LinkedList interface for Linked List
+   
 ## Members
-* [new LinkedList()](#new_LinkedList_new)
+* [constructor](#new_LinkedList_new)
 * [.length](#LinkedList+length)
 * [.addItem(itemValue)](#LinkedList+addItem) ⇒ <code>void</code>
 * [.addItemAtStart(itemValue)](#LinkedList+addItemAtStart) ⇒ <code>void</code>
