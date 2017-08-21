@@ -3,21 +3,20 @@
 **Kind**: global class  
 
 ### Members
-* [LinkedList](#LinkedList)
-    * [new LinkedList()](#new_LinkedList_new)
-    * [.length](#LinkedList+length)
-    * [.addItem(itemValue)](#LinkedList+addItem) ⇒ <code>void</code>
-    * [.addItemAtStart(itemValue)](#LinkedList+addItemAtStart) ⇒ <code>void</code>
-    * [.addItemAtIndex(index, data)](#LinkedList+addItemAtIndex) ⇒ <code>void</code>
-    * [.getLastItem()](#LinkedList+getLastItem) ⇒ <code>any</code>
-    * [.getFirstItem()](#LinkedList+getFirstItem) ⇒ <code>any</code>
-    * [.getItemAtIndex(index)](#LinkedList+getItemAtIndex) ⇒ <code>any</code>
-    * [.removeFirstItem()](#LinkedList+removeFirstItem) ⇒ <code>void</code>
-    * [.removeLastItem()](#LinkedList+removeLastItem) ⇒ <code>void</code>
-    * [.removeItemAtIndex(index)](#LinkedList+removeItemAtIndex) ⇒ <code>void</code>
-    * [.updateItem(index, value)](#LinkedList+updateItem) ⇒ <code>void</code>
-    * [.map(callback)](#LinkedList+map) ⇒ <code>void</code>
-    * [.toArray()](#LinkedList+toArray) ⇒ <code>Array.&lt;any&gt;</code>
+* [new LinkedList()](#new_LinkedList_new)
+* [.length](#LinkedList+length)
+* [.addItem(itemValue)](#LinkedList+addItem) ⇒ <code>void</code>
+* [.addItemAtStart(itemValue)](#LinkedList+addItemAtStart) ⇒ <code>void</code>
+* [.addItemAtIndex(index, data)](#LinkedList+addItemAtIndex) ⇒ <code>void</code>
+* [.getLastItem()](#LinkedList+getLastItem) ⇒ <code>any</code>
+* [.getFirstItem()](#LinkedList+getFirstItem) ⇒ <code>any</code>
+* [.getItemAtIndex(index)](#LinkedList+getItemAtIndex) ⇒ <code>any</code>
+* [.removeFirstItem()](#LinkedList+removeFirstItem) ⇒ <code>void</code>
+* [.removeLastItem()](#LinkedList+removeLastItem) ⇒ <code>void</code>
+* [.removeItemAtIndex(index)](#LinkedList+removeItemAtIndex) ⇒ <code>void</code>
+* [.updateItem(index, value)](#LinkedList+updateItem) ⇒ <code>void</code>
+* [.map(callback)](#LinkedList+map) ⇒ <code>void</code>
+* [.toArray()](#LinkedList+toArray) ⇒ <code>Array.&lt;any&gt;</code>
     
 <a name="new_LinkedList_new"></a>
 
