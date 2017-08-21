@@ -19,7 +19,7 @@ Ds-Lib provides the **DsLib.LinkedList** interface for Linked List
     
 <a name="new_LinkedList_new"></a>
 
-### new DsLib.LinkedList()
+### constructor
 Creates an instance of LinkedList.
 ```
 var linkedList = new DsLib.LinkedList()
