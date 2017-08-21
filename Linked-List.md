@@ -1,5 +1,5 @@
 [Linked List](https://en.wikipedia.org/wiki/Linked_list) are one of the most fundamental data structures used to associate linked or "chained" data in memory.
-Ds-Lib provides the DsLib.LinkedList interface for Linked List
+Ds-Lib provides the **DsLib.LinkedList** interface for Linked List
    
 ## Members
 * [constructor](#new_LinkedList_new)
