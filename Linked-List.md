@@ -51,7 +51,8 @@ Adds a new item in the tail of linked list
 linkedList.addItem(1);
 linkedList.addItem(2);
 linkedList.addItem(3);
-console.log(linkedList.toArray()); // [1, 2]
+
+console.log(linkedList.toArray()); // [1, 2, 3]
 ```
 
 <a name="LinkedList+addItemAtStart"></a>
@@ -64,6 +65,17 @@ Adds an item at the head of the linked list
 | Param | Type | Description |
 | --- | --- | --- |
 | itemValue | <code>any</code> | Item to be added |
+```
+linkedList.addItem(1);
+linkedList.addItem(2);
+
+console.log(linkedList.toArray()); // [1, 2]
+
+linkedList.addItemAtStart(0); // Adds 0 as the start element of linked list
+linkedList.addItemAtStart(58); // Adds 58 as the new start element before 0
+
+console.log(linkedList.toArray()); // [58, 0, 1, 2]
+```
 
 <a name="LinkedList+addItemAtIndex"></a>
 
