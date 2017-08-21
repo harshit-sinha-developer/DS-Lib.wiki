@@ -88,6 +88,16 @@ Adds an item in the linked list at the given index
 | --- | --- | --- |
 | index | <code>number</code> | Index |
 | data | <code>any</code> | Item to be added |
+```
+linkedList.addItem(1);
+linkedList.addItem(2);
+linkedList.addItem(3);
+
+console.log(linkedList.toArray()); // [1, 2, 3]
+
+linkedList.addItemAtIndex(1, 44); // Adds 44 at index 1
+console.log(linkedList.toArray()); // [1, 44, 2, 3]
+```
 
 <a name="LinkedList+getLastItem"></a>
 
