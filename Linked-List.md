@@ -47,10 +47,10 @@ Adds a new item in the tail of linked list
 | itemValue | <code>any</code> | Item to be added |
 ```
 linkedList.addItem(1);
-linkedList.addItem(2);
+linkedList.addItem("John");
 linkedList.addItem(3);
 
-console.log(linkedList.toArray()); // [1, 2, 3]
+console.log(linkedList.toArray()); // [1, "John", 3]
 ```
 
 <a name="LinkedList+addItemAtStart"></a>
@@ -105,6 +105,13 @@ Gets the last item of the linked list
 **Kind**: instance method of [<code>LinkedList</code>](#LinkedList)  
 **Returns**: <code>any</code> - The last item  
 <a name="LinkedList+getFirstItem"></a>
+```
+linkedList.addItem(1);
+linkedList.addItem(2);
+linkedList.addItem(3);
+
+console.log(linkedList.getLastItem()); // 3
+```
 
 ### linkedList.getFirstItem() ⇒ <code>any</code>
 Gets the first item of the linked list
@@ -112,6 +119,13 @@ Gets the first item of the linked list
 **Kind**: instance method of [<code>LinkedList</code>](#LinkedList)  
 **Returns**: <code>any</code> - The first item  
 <a name="LinkedList+getItemAtIndex"></a>
+```
+linkedList.addItem(1);
+linkedList.addItem(2);
+linkedList.addItem(3);
+
+console.log(linkedList.getFirstItem()); // 1
+```
 
 ### linkedList.getItemAtIndex(index) ⇒ <code>any</code>
 Gets an item from the linked list at the given index
@@ -122,6 +136,13 @@ Gets an item from the linked list at the given index
 | Param | Type | Description |
 | --- | --- | --- |
 | index | <code>number</code> | Index |
+```
+linkedList.addItem(1);
+linkedList.addItem(2);
+linkedList.addItem(3);
+
+console.log(linkedList.getItemAtIndex(1)); // 2
+```
 
 <a name="LinkedList+removeFirstItem"></a>
 
