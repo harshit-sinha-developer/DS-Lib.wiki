@@ -1,8 +1,4 @@
-
-## LinkedList
-**Kind**: global class  
-
-### Members
+## Members
 * [new LinkedList()](#new_LinkedList_new)
 * [.length](#LinkedList+length)
 * [.addItem(itemValue)](#LinkedList+addItem) ⇒ <code>void</code>
