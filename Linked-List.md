@@ -35,6 +35,9 @@ The length of the linked list
 **Kind**: instance property of [<code>LinkedList</code>](#LinkedList)  
 **Read only**: true  
 <a name="LinkedList+addItem"></a>
+```
+console.log(linkedList.length); // Outputs the current length of the linked list
+```
 
 ### linkedList.addItem(itemValue) ⇒ <code>void</code>
 Adds a new item in the tail of linked list
@@ -44,6 +47,12 @@ Adds a new item in the tail of linked list
 | Param | Type | Description |
 | --- | --- | --- |
 | itemValue | <code>any</code> | Item to be added |
+```
+linkedList.addItem(1);
+linkedList.addItem(2);
+linkedList.addItem(3);
+console.log(linkedList.toArray()); // [1, 2]
+```
 
 <a name="LinkedList+addItemAtStart"></a>
 
